@@ -1,0 +1,4 @@
+two [-1, 1, -1]
+four [-1, 1, -1, 1, -1]
+five [-1, 1, -1, 1, -1, 1]
+All separations exceed 1e-28 in impedance. Twelve negative controls rejected.

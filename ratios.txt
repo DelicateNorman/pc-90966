@@ -1,0 +1,4 @@
+('0.125', '0.25', '0.125', '1') strict increase at 13 successive probes including u=b
+('0.21', '0.75', '0.7', '0.2') strict increase at 13 successive probes including u=b
+('0.15', '0.26', '2', '0.1') strict increase at 13 successive probes including u=b
+('0.72', '0.83', '1.8', '1.2') strict increase at 13 successive probes including u=b
